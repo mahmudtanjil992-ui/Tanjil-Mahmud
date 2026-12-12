@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --fm-navy-950: #061021;
+    --fm-navy-900: #0a192f;
+    --fm-navy-800: #0f2547;
+    --fm-navy-700: #163461;
+    --fm-cobalt-600: #1d4ed8;
+    --fm-canvas: #f8fafc;
+    --fm-surface: #ffffff;
+    --fm-border: #e2e8f0;
+    --fm-ink: #0f172a;
+    --fm-ink-muted: #475569;
+  }
+
+  html.dark {
+    --fm-canvas: #020617;
+    --fm-surface: #0f172a;
+    --fm-border: #1e293b;
+    --fm-ink: #f8fafc;
+    --fm-ink-muted: #94a3b8;
+    color-scheme: dark;
+  }
+
+  html {
+    font-family: "DM Sans", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+    background-color: var(--fm-canvas);
+    color: var(--fm-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark input,
+  html.dark select,
+  html.dark textarea {
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", "Noto Sans Bengali", system-ui, -apple-system, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-nums {
+    font-family: "JetBrains Mono", "Noto Sans Bengali", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
