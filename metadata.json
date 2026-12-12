@@ -1,0 +1,8 @@
+{
+  "name": "Remix FundMate",
+  "description": "Shared Group Finance Management System with multi-account ledgers, approval workflows, business tracking, savings goals, and loan management in BDT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
